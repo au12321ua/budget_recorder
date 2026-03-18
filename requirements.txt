@@ -1,0 +1,3 @@
+# 实际上没有外部依赖
+# 如果需要打包为exe，需要pyinstaller
+pyinstaller
